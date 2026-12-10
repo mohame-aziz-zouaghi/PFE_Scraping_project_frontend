@@ -16,7 +16,7 @@ export interface User {
   /** Empty string until `/auth/me` fills it in. */
   username: string;
   role: Role;
-  tier: "free" | "premium" | "business";
+  tier: "free" | "paid" | "admin";
   is_active: boolean;
   is_verified: boolean;
   display_name: string | null;

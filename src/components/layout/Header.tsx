@@ -47,7 +47,7 @@ export default function Header() {
             <NavLink to="/search" className={linkClass}>
               Search
             </NavLink>
-            {isAuthenticated && (
+            {isAdmin && (
               <NavLink to="/alerts" className={linkClass}>
                 Alerts
               </NavLink>
@@ -171,7 +171,7 @@ export default function Header() {
           >
             Search
           </NavLink>
-          {isAuthenticated && (
+          {isAdmin && (
             <NavLink
               to="/alerts"
               className={linkClass}
